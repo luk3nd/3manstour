@@ -4,7 +4,7 @@
 # quindi su "deploy" mettiamo il risultato di `npm run build` (dist/), non il sorgente.
 #
 # Flusso:
-#   push su main  ->  build (+ PHPMailer)  ->  push del sito compilato su "deploy"
+#   push su main  ->  build  ->  push del sito compilato su "deploy"
 #   Plesk Git (branch "deploy", mode Automatic)  ->  pubblica nella document root
 #
 # Nota: la cronologia del branch "deploy" viene mantenuta (nessun force push), così
@@ -40,17 +40,8 @@ jobs:
           node-version: 22
           cache: npm
 
-      - name: Setup PHP (per PHPMailer)
-        uses: shivammathur/setup-php@v2
-        with:
-          php-version: '8.2'
-          tools: composer
-
       - name: Dipendenze JS
         run: npm ci
-
-      - name: PHPMailer (public/api/vendor)
-        run: composer install --working-dir=public/api --no-dev --optimize-autoloader
 
       - name: Build del sito
         env:

@@ -5,7 +5,7 @@
 #   2) docker compose up     -> serve dist/ con Apache + PHP su http://localhost:8080
 #   3) apri http://localhost:8080/contatti/
 #
-# Le variabili SMTP vengono lette dal file .env nella root del progetto
+# Le variabili di Resend vengono lette dal file .env nella root del progetto
 # (copia .env.example in .env e compila i valori reali).
 
 services:
@@ -19,12 +19,8 @@ services:
     volumes:
       - ./dist:/var/www/html
     environment:
-      SMTP_HOST: ${SMTP_HOST:-}
-      SMTP_PORT: ${SMTP_PORT:-587}
-      SMTP_USER: ${SMTP_USER:-}
-      SMTP_PASS: ${SMTP_PASS:-}
-      SMTP_SECURE: ${SMTP_SECURE:-tls}
+      RESEND_API_KEY: ${RESEND_API_KEY:-}
       MAIL_FROM: ${MAIL_FROM:-}
-      MAIL_FROM_NAME: ${MAIL_FROM_NAME:-Sito web}
+      MAIL_FROM_NAME: ${MAIL_FROM_NAME:-3 Man's Tour}
       CONTACT_TO: ${CONTACT_TO:-}
     restart: unless-stopped

@@ -2,11 +2,11 @@
 title: "Privacy Policy"
 subtitle: "Come trattiamo i dati personali."
 description: "Informativa sul trattamento dei dati personali ai sensi del Regolamento UE 2016/679 (GDPR)."
-updatedDate: 2026-10-11
+updatedDate: 2026-12-10
 order: 90
 ---
 
-**Ultimo aggiornamento:** ottobre 2026
+**Ultimo aggiornamento:** dicembre 2026
 
 La presente informativa descrive come vengono trattati i dati personali degli utenti che
 navigano su questo sito e che utilizzano il modulo di contatto, ai sensi del Regolamento UE
@@ -46,6 +46,14 @@ precontrattuali.
 
 I dati sono conservati per il tempo necessario a gestire la richiesta e adempiere a eventuali
 obblighi di legge.
+
+## Destinatari e fornitori
+
+I messaggi inviati dal modulo di contatto sono consegnati tramite **Resend** (Resend, Inc.,
+Stati Uniti), che tratta i dati per conto del titolare al solo fine di recapitarli, sulla base
+di un accordo per il trattamento dei dati (DPA) e con le garanzie previste dal GDPR. I dati di
+analisi sono trattati da **Google Ireland Limited** come descritto sopra. I dati non vengono
+venduti né ceduti a terzi per finalità di marketing.
 
 ## Diritti dell'interessato
 

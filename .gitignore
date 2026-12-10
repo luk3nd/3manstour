@@ -18,16 +18,10 @@ pnpm-debug.log*
 .env.production
 .env.local
 
-# configurazione locale (credenziali SMTP) — NON versionare
+# configurazione locale (API key e credenziali) — NON versionare
 api-config.local.php
 public/api/config.local.php
 *.local.php
-
-# composer (PHPMailer vendor)
-# Il composer.lock invece è versionato: la build deve installare la stessa
-# versione provata in locale, altrimenti Composer risolve l'ultima e una nuova
-# advisory di sicurezza può far fallire il deploy senza che sia cambiato nulla.
-public/api/vendor/
 
 # macOS
 .DS_Store

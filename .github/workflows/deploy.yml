@@ -14,8 +14,6 @@
 #   REMOTE_SSH_KEY  chiave privata SSH (contenuto del file, righe BEGIN/END incluse)
 #
 # NOTE IMPORTANTI
-# - `api/vendor/` (PHPMailer installato con Composer) è ESCLUSO da rsync: se un deploy
-#   lo cancellasse, il form contatti smetterebbe di funzionare.
 # - Se nella document root hai altri file gestiti a mano, aggiungi qui sotto un
 #   `--exclude` oppure togli `--delete` (così i file vecchi non vengono rimossi).
 # - In alternativa senza SSH si può usare FTPS (vedi README, sezione Deploy).
@@ -65,7 +63,6 @@ jobs:
       - name: Deploy (rsync)
         run: |
           rsync -avz --delete \
-            --exclude 'api/vendor/***' \
             --exclude '.well-known/***' \
             -e "ssh -i ~/.ssh/id_deploy -p ${{ secrets.REMOTE_PORT }} -o StrictHostKeyChecking=accept-new" \
             dist/ "${{ secrets.REMOTE_USER }}@${{ secrets.REMOTE_HOST }}:${{ secrets.REMOTE_PATH }}"
